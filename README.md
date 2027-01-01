@@ -30,7 +30,7 @@ account required.
 | Logix PLC Emulator | v11.2.2 (files for Ignition 8.3 and 2027 beta) | Apache-2.0 | [module-plc-emulator](https://github.com/Gaskony-Ignition/module-plc-emulator) |
 | Python 3 Integration | v5.0.2 (files for Ignition 8.3 and 2027 beta) | Apache-2.0 | [module-python3](https://github.com/Gaskony-Ignition/module-python3) |
 | Git Integration | v4.12.0 (files for Ignition 8.3 and 2027 beta) | Beerware | [module-git-integration](https://github.com/Gaskony-Ignition/module-git-integration) |
-| Web IDE | v2.1.1 (files for Ignition 8.3 and 2027 beta) | Apache-2.0 | [module-web-ide](https://github.com/Gaskony-Ignition/module-web-ide) |
+| Web IDE | v2.1.2 (files for Ignition 8.3 and 2027 beta) | Apache-2.0 | [module-web-ide](https://github.com/Gaskony-Ignition/module-web-ide) |
 
 Git Integration is a fork, not original work here: it was created by Enzo
 Sagnelonge at [AXONE-IO](https://www.axone-io.com/) and substantially reworked by
